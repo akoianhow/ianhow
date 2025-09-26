@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: hsl(0, 0%, 93%);
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  padding: 28px 36px;
+  border-left: 1px solid #eee;
+}
+
+/*Header*/
+.header {
+  background: hsl(0, 0%, 75%);
+  padding: 28px;
+  border-radius: 4px;
+  margin-bottom: 18px;
+  text-align: center;
+}
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+.header .title {
+  color: #666;
+  margin-top: 8px;
+}
+
+.card {
+  background: transparent;
+}
+.card h2 {
+  color: hsl(0, 0%, 16%);
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  gap: 32px;
+  padding: 32px;
+  background: #ffff;
+}
+
+.sidebar {
+  width: 320px;
+  background: hsl(200, 79%, 40%);
+  padding: 28px;
+  color: #ffff;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.profile-photo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+.profile-photo img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 4px solid #f9f9f9;
+  object-fit: cover;
+}
+.skills h3 {
+  margin-top: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding-bottom: 8px;
+}
+.skill {
+  margin: 10px 0;
+}
+.skill-name {
+  font-size: 13px;
+  margin-bottom: 6px;
+  opacity: 0.95;
+}
+.skill-bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.skill-fill {
+  height: 100%;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.experience-item,
+.project-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+.experience-item h3,
+.project-left h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #123;
+}
+
+.education .edu-item {
+  padding: 8px 0;
+}
+/* Summary */
+.summary ul {
+  margin: 0;
+  padding-left: 20px;
+}
+.summary li {
+  margin: 8px 0;
+  line-height: 1.45;
+}
+/* Responsive */
+@media (max-width: 900px) {
+  .app {
+    flex-direction: column;
+    padding: 18px;
+  }
+  .sidebar {
+    width: 100%;
+    order: 2;
+  }
+  .main {
+    order: 1;
+    border-left: none;
+    padding: 8px;
+  }
+  .exp-item,
+  .project-item {
+    flex-direction: column;
+  }
+  .exp-right,
+  .proj-right {
+    text-align: left;
+    margin-top: 10px;
+  }
+}
